@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>STRIPE STUDIO · 三条纹智选 | adidas 品牌智能营销服务站</title>
+<meta name="description" content="以用户为中心的诚信 AI 导购与营销共创平台：可溯源问答、个性化选品、文案工坊、评论洞察。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ SVG 图标库 ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-stripes" viewBox="0 0 40 32"><path d="M2 30 L13 2 M13 30 L24 2 M24 30 L35 2" stroke="currentColor" stroke-width="4.5" fill="none" stroke-linecap="square"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 15a3 3 0 0 1-3 3H8l-5 3V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3z"/><path d="M8 9h8M8 13h5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4l11-11a2.5 2.5 0 0 0-3.5-3.5L4.5 16.5z"/><path d="M14 7l3.5 3.5"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M2 12h4l3-7 4 14 3-7h6"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5z"/><path d="M3 13l9 5 9-5M3 17l9 4 9-4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 2.5 2.5 7z"/><path d="M10 13 21 3"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2" y="13" width="4" height="6" rx="1.5"/><rect x="18" y="13" width="4" height="6" rx="1.5"/><path d="M20 19a4 4 0 0 1-4 3h-3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.2 8 11 4.6-1.8 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M20 5v6h-6"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9 6H5a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v1a3 3 0 0 1-3 3M20 6h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2v1a3 3 0 0 1-3 3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3.5 3.5M15.5 15.5 19 19M19 5l-3.5 3.5M8.5 15.5 5 19"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ 顶部 ============ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#home" data-nav="home" aria-label="返回首页">
+      <span class="brand-mark"><svg><use href="#i-stripes"/></svg></span>
+      <span class="brand-text">
+        <strong>STRIPE STUDIO</strong>
+        <small>三条纹智选 · adidas 品牌智能营销服务站</small>
+      </span>
+    </a>
+    <div class="header-right">
+      <span class="trust-chip" title="每条回答均附知识库来源；超范围问题拒答"><svg><use href="#i-shield"/></svg> 诚信模式 ON</span>
+      <button class="btn btn-ghost btn-sm" id="headerHuman"><svg><use href="#i-headset"/></svg> 转人工</button>
+    </div>
+  </div>
+  <nav class="nav-bar" aria-label="主导航">
+    <div class="nav-inner" id="navInner">
+      <button class="nav-item active" data-nav="home"><svg><use href="#i-home"/></svg>首页概览</button>
+      <button class="nav-item" data-nav="qa"><svg><use href="#i-chat"/></svg>智能问答</button>
+      <button class="nav-item" data-nav="reco"><svg><use href="#i-target"/></svg>智选推荐</button>
+      <button class="nav-item" data-nav="copy"><svg><use href="#i-pen"/></svg>文案工坊</button>
+      <button class="nav-item" data-nav="insight"><svg><use href="#i-pulse"/></svg>评论洞察</button>
+      <button class="nav-item" data-nav="biz"><svg><use href="#i-layers"/></svg>品牌与商业</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============ 首页 ============ -->
+<section class="view active" id="view-home">
+  <div class="hero">
+    <div class="hero-stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow light">IMPOSSIBLE IS NOTHING · 概念作品</span>
+        <h1>每个答案，<br>都该有<span class="hl">出处</span>。</h1>
+        <p class="hero-lead">不做催单的 AI，做讲依据的顾问。<br>基于 adidas 公开知识库，把「以用户为中心」和「诚信营销」写进每一次回答。</p>
+        <div class="hero-cta">
+          <button class="btn btn-lime" data-nav="qa">开始咨询 <svg><use href="#i-arrow"/></svg></button>
+          <button class="btn btn-outline-light" data-nav="reco">30 秒拿到选品建议</button>
+        </div>
+        <div class="hero-facts">
+          <div><b>24</b><span>条带来源的知识条目</span></div>
+          <div><b>4</b><span>项 AI 营销能力</span></div>
+          <div><b>0</b><span>条编造价格 / 库存</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><em>可信回答示例</em></div>
+        <div class="mini-chat">
+          <div class="mini-q">新手想开始跑步，该怎么选？</div>
+          <div class="mini-a">
+            <p>官方跑鞋指南按使用目的分四类：日常跑可看 SUPERNOVA，竞速看 adizero，追求回馈感看 ULTRABOOST，科技控看 4DFWD。</p>
+            <div class="mini-src"><svg><use href="#i-quote"/></svg> 依据 K21 · 官方跑鞋选购指南</div>
+            <div class="mini-note">仅依据公开资料整理，不构成购买建议。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="section-rule"><i></i></div><span class="eyebrow">WHAT WE DO</span><h2>一个工作台，四段营销能力</h2></div>
+      <p class="section-sub">问答、推荐、文案、洞察共用同一份品牌知识库，回答互相可追溯。</p>
+    </div>
+    <div class="cap-grid">
+      <button class="cap-card" data-nav="qa">
+        <span class="cap-ico"><svg><use href="#i-chat"/></svg></span>
+        <span class="cap-no">01 / 可信问答</span>
+        <strong>每条结论都挂来源</strong>
+        <p>意图识别 → 知识检索 → 带引用的回答；超范围问题安全拒答并给转人工路径。</p>
+        <span class="cap-link">进入问答 <svg><use href="#i-arrow"/></svg></span>
+      </button>
+      <button class="cap-card" data-nav="reco">
+        <span class="cap-ico"><svg><use href="#i-target"/></svg></span>
+        <span class="cap-no">02 / 智选推荐</span>
+        <strong>先问需求，再谈产品</strong>
+        <p>场景、脚感、风格三维打分，输出匹配理由与知识依据，不猜价格、不承诺库存。</p>
+        <span class="cap-link">开始匹配 <svg><use href="#i-arrow"/></svg></span>
+      </button>
+      <button class="cap-card" data-nav="copy">
+        <span class="cap-ico"><svg><use href="#i-pen"/></svg></span>
+        <span class="cap-no">03 / 文案工坊</span>
+        <strong>会写，也懂得克制</strong>
+        <p>多场景多语气生成三版文案，内置违规词校验，不写「全网最低」这类夸大表述。</p>
+        <span class="cap-link">生成文案 <svg><use href="#i-arrow"/></svg></span>
+      </button>
+      <button class="cap-card" data-nav="insight">
+        <span class="cap-ico"><svg><use href="#i-pulse"/></svg></span>
+        <span class="cap-no">04 / 评论洞察</span>
+        <strong>把吐槽变成改进项</strong>
+        <p>情感打分 + 维度归因，输出可落地的服务与内容建议，商家侧听得见真实声音。</p>
+        <span class="cap-link">分析评论 <svg><use href="#i-arrow"/></svg></span>
+      </button>
+    </div>
+
+    <div class="path-block">
+      <div class="section-head compact"><div><div class="section-rule"><i></i></div><span class="eyebrow">USER JOURNEY</span><h2>从进入到转化，路径不绕弯</h2></div></div>
+      <ol class="path-list">
+        <li><span class="step">01</span><b>进入</b><small>欢迎语 + 推荐问题，零学习成本</small></li>
+        <li><span class="step">02</span><b>咨询</b><small>可溯源问答，不确定就明说</small></li>
+        <li><span class="step">03</span><b>共创</b><small>选品建议 / 文案 / 评论洞察</small></li>
+        <li><span class="step">04</span><b>转化</b><small>跳转官方渠道，或一键转人工</small></li>
+      </ol>
+    </div>
+
+    <div class="integrity-band">
+      <div class="integrity-title"><svg><use href="#i-shield"/></svg><div><span class="eyebrow light">HONEST MARKETING</span><h3>四条「不做」，比漂亮话更重要</h3></div></div>
+      <ul class="integrity-list">
+        <li><b>不编价格</b><span>不接入实时价库，绝不生成折扣与库存承诺</span></li>
+        <li><b>不推停产联名</b><span>Yeezy 合作已终止，不作为推荐对象</span></li>
+        <li><b>不硬凑答案</b><span>超范围明确拒答，附推荐问题与转人工入口</span></li>
+        <li><b>不冒充官方</b><span>示例数据与商业测算均显式标注</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 智能问答 ============ -->
+<section class="view" id="view-qa">
+  <div class="wrap">
+    <div class="page-head">
+      <div><span class="eyebrow">01 / TRUSTED QA</span><h2>品牌知识库智能问答</h2><p>问品牌、问科技、问怎么选。每条结论都附条目编号与公开来源。</p></div>
+      <div class="kb-stat"><b id="kbCount">24</b><span>条知识条目<br><em id="kbVersion">v1.0 · 2026-12</em></span></div>
+    </div>
+
+    <div class="qa-layout">
+      <div class="chat-panel">
+        <div class="chat-head">
+          <span class="bot-avatar"><svg><use href="#i-stripes"/></svg></span>
+          <div><b>条纹顾问</b><small>基于 adidas 公开品牌知识库 · 本地检索，稳定可溯源</small></div>
+          <span class="live-badge"><i></i> ONLINE</span>
+        </div>
+        <div class="chat-log" id="chatLog" aria-live="polite"></div>
+        <div class="quick-row" id="quickRow"></div>
+        <div class="chat-input">
+          <div class="input-shell">
+            <textarea id="qaInput" rows="1" placeholder="例如：BOOST 和 Primeknit 分别是什么？" aria-label="输入问题"></textarea>
+            <button class="btn-send" id="qaSend" aria-label="发送"><svg><use href="#i-send"/></svg></button>
+          </div>
+          <div class="input-tools">
+            <button class="tool-btn" id="qaHuman"><svg><use href="#i-headset"/></svg> 转人工</button>
+            <button class="tool-btn" id="qaClear"><svg><use href="#i-refresh"/></svg> 清空对话</button>
+            <span class="input-hint">Enter 发送 · Shift+Enter 换行</span>
+          </div>
+        </div>
+      </div>
+      <aside class="kb-panel">
+        <div class="kb-panel-head"><svg><use href="#i-layers"/></svg><b>知识库浏览器</b><span id="kbCatCount"></span></div>
+        <p class="kb-panel-tip">点击条目可查看原文与来源，与回答中的引用编号一一对应。</p>
+        <div class="kb-filters" id="kbFilters"></div>
+        <div class="kb-list" id="kbList"></div>
+        <div class="kb-disclaimer"><svg><use href="#i-info"/></svg><span id="kbDisclaimer"></span></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 智选推荐 ============ -->
+<section class="view" id="view-reco">
+  <div class="wrap">
+    <div class="page-head">
+      <div><span class="eyebrow">02 / SMART MATCH</span><h2>先聊需求，再看产品</h2><p>三个维度打分，输出匹配理由与知识依据；不涉及价格、库存与促销。</p></div>
+      <div class="kb-stat alt"><b>8</b><span>个系列定位<br><em>基于 K21 选购思路</em></span></div>
+    </div>
+    <div class="reco-layout">
+      <div class="form-card">
+        <div class="form-card-head"><span class="form-no">STEP 1</span><h3>你的使用场景</h3><p>单选，决定主权重</p></div>
+        <div class="chip-group" data-group="scene">
+          <button class="chip" data-val="跑步">日常跑步</button><button class="chip" data-val="通勤">都市通勤</button>
+          <button class="chip" data-val="穿搭">街头穿搭</button><button class="chip" data-val="户外">户外徒步</button>
+          <button class="chip" data-val="经典">经典复古</button><button class="chip" data-val="环保">在意环保</button>
+        </div>
+        <div class="form-card-head"><span class="form-no">STEP 2</span><h3>你更在意的脚感 / 取向</h3><p>可多选，最多 2 项</p></div>
+        <div class="chip-group" data-group="feel" data-max="2">
+          <button class="chip" data-val="缓震">柔软缓震</button><button class="chip" data-val="支撑">稳定支撑</button>
+          <button class="chip" data-val="轻量">轻盈竞速</button><button class="chip" data-val="科技">结构科技感</button>
+          <button class="chip" data-val="抓地">抓地防滑</button><button class="chip" data-val="入门">新手友好</button>
+        </div>
+        <div class="form-card-head"><span class="form-no">STEP 3</span><h3>风格偏好</h3><p>单选</p></div>
+        <div class="chip-group" data-group="style">
+          <button class="chip" data-val="运动性能">运动性能</button><button class="chip" data-val="复古街头">复古街头</button>
+          <button class="chip" data-val="简约">简约百搭</button><button class="chip" data-val="进阶">进阶玩家</button>
+        </div>
+        <button class="btn btn-black btn-block" id="recoGo"><svg><use href="#i-spark"/></svg> 生成我的智选清单</button>
+        <div class="form-note"><svg><use href="#i-shield"/></svg> 仅做产品定位适配，不采集个人身份信息，不输出报价。</div>
+      </div>
+      <div class="reco-result" id="recoResult">
+        <div class="empty-state">
+          <span class="empty-ico"><svg><use href="#i-target"/></svg></span>
+          <h3>清单还空着</h3>
+          <p>选好场景与偏好，点一下生成，我会把匹配理由和知识依据一起交给你。</p>
+          <div class="empty-chips"><span>可溯源</span><span>不猜价格</span><span>不逼单</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 文案工坊 ============ -->
+<section class="view" id="view-copy">
+  <div class="wrap">
+    <div class="page-head">
+      <div><span class="eyebrow">03 / COPY STUDIO</span><h2>营销文案工坊</h2><p>只调用知识库里核实过的产品事实，写完自动过一遍合规校验。</p></div>
+      <div class="kb-stat alt"><b>3</b><span>版候选文案<br><em>多语气对比</em></span></div>
+    </div>
+    <div class="copy-layout">
+      <div class="form-card">
+        <div class="form-card-head"><span class="form-no">BRIEF</span><h3>创作需求卡</h3><p>选得越具体，文案越不套话</p></div>
+        <label class="field"><span>产品 / 系列</span><select id="copyProduct"></select></label>
+        <label class="field"><span>投放场景</span><select id="copyScene"></select></label>
+        <label class="field"><span>语气调性</span><select id="copyTone"></select></label>
+        <label class="field"><span>目标人群</span><select id="copyAudience">
+          <option>潜在新客</option><option>adiClub 会员</option><option>复购老客</option><option>校园 / 跑团</option>
+        </select></label>
+        <label class="field"><span>篇幅</span><select id="copyLen"><option value="short">短版 · 社媒一句话</option><option value="mid" selected>中版 · 图文主文案</option><option value="long">长版 · 落地页段落</option></select></label>
+        <button class="btn btn-black btn-block" id="copyGo"><svg><use href="#i-pen"/></svg> 生成三版文案</button>
+        <div class="form-note"><svg><use href="#i-shield"/></svg> 内置违禁词表，命中会提示并自动替换为克制表述。</div>
+      </div>
+      <div class="copy-result" id="copyResult">
+        <div class="empty-state">
+          <span class="empty-ico"><svg><use href="#i-pen"/></svg></span>
+          <h3>还没落笔</h3>
+          <p>填好左侧需求卡，一次给你三个不同语气的版本，并标注用到的知识依据。</p>
+          <div class="empty-chips"><span>事实可查</span><span>合规校验</span><span>一键复制</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 评论洞察 ============ -->
+<section class="view" id="view-insight">
+  <div class="wrap">
+    <div class="page-head">
+      <div><span class="eyebrow">04 / VOICE OF CUSTOMER</span><h2>用户评论情感洞察</h2><p>逐条情感打分 + 维度归因，把零散吐槽整理成可执行的改进项。</p></div>
+      <div class="kb-stat alt"><b>6</b><span>个归因维度<br><em>尺码 / 舒适 / 外观 / 质量 / 价格 / 服务</em></span></div>
+    </div>
+    <div class="insight-input card">
+      <div class="insight-input-head"><div><h3>粘贴或输入评论</h3><p>一行一条；以下为作品内置示例数据，非真实用户评论。</p></div><button class="btn btn-ghost btn-sm" id="loadSample"><svg><use href="#i-refresh"/></svg> 载入示例</button></div>
+      <textarea id="reviewInput" rows="5" placeholder="一行一条评论，例如：鞋面透气不错，就是尺码有点偏小…"></textarea>
+      <div class="insight-actions"><button class="btn btn-black" id="insightGo"><svg><use href="#i-pulse"/></svg> 开始分析</button><span class="input-hint">纯本地规则引擎，不上传任何内容</span></div>
+    </div>
+    <div id="insightResult"></div>
+  </div>
+</section>
+
+<!-- ============ 品牌与商业 ============ -->
+<section class="view" id="view-biz">
+  <div class="wrap">
+    <div class="page-head">
+      <div><span class="eyebrow">05 / STRATEGY & BUSINESS</span><h2>品牌洞察、AI 工作流与商业模型</h2><p>作品背后的分析逻辑、提示词设计与可落地的变现测算，全部摊开给你看。</p></div>
+    </div>
+
+    <!-- 用户画像 -->
+    <div class="biz-sec" data-step="01">
+      <div class="section-head compact"><div><span class="eyebrow">PERSONAS</span><h2>谁在用，卡在哪一步</h2></div><p class="section-sub">画像来自运动消费的公开常识与官方产品分类逻辑，用于演示定位方法。</p></div>
+      <div class="persona-grid">
+        <div class="persona">
+          <div class="persona-top"><span class="p-ico"><svg><use href="#i-user"/></svg></span><div><b>进阶跑者 · 阿哲</b><small>26 岁 / 每周 3 练 / 关注 PB</small></div></div>
+          <dl><dt>消费场景</dt><dd>备赛期换鞋、竞速与日常训练鞋分开买，习惯先查科技参数再下单。</dd>
+          <dt>真实痛点</dt><dd>产品线命名多、科技词密集，分不清 adizero / ULTRABOOST / 4DFWD 的适用边界；怕买错脚感。</dd>
+          <dt>我们怎么解</dt><dd>按官方指南的"使用目的分类"给可溯源解释，并给场景化匹配理由，不替他下结论。</dd></dl>
+        </div>
+        <div class="persona">
+          <div class="persona-top"><span class="p-ico"><svg><use href="#i-user"/></svg></span><div><b>都市通勤者 · 小林</b><small>30 岁 / 穿搭党 / 重颜值与舒适</small></div></div>
+          <dl><dt>消费场景</dt><dd>刷到种草内容后搜「Samba 尺码」「通勤鞋」；周末逛街或线上顺手下单。</dd>
+          <dt>真实痛点</dt><dd>网上的尺码说法互相矛盾，分不清 Performance 与 Originals 线；担心被营销话术催单。</dd>
+          <dt>我们怎么解</dt><dd>尺码问题直接引用官方 2024 版型规则提示，穿搭类给系列文化来历，全程无价格施压。</dd></dl>
+        </div>
+        <div class="persona">
+          <div class="persona-top"><span class="p-ico"><svg><use href="#i-user"/></svg></span><div><b>家庭 / 校园采购 · 陈姐</b><small>38 岁 / 给孩子与家人买 / 重耐用与售后</small></div></div>
+          <dl><dt>消费场景</dt><dd>开学季、生日礼赠、社团团购；更信任官方渠道与清晰的退换规则。</dd>
+          <dt>真实痛点</dt><dd>怕买到非授权渠道商品，看不懂吊牌、鞋盒与 7 天无理由的保持条件；问不到人。</dd>
+          <dt>我们怎么解</dt><dd>把官方退换与渠道提示做成可引用条目，答不了就明确拒答并一键转人工。</dd></dl>
+        </div>
+      </div>
+    </div>
+
+    <!-- 场景痛点表 -->
+    <div class="biz-sec" data-step="02">
+      <div class="section-head compact"><div><span class="eyebrow">SCENARIO × PAIN</span><h2>消费场景与痛点对照</h2></div></div>
+      <div class="table-scroll"><table class="dtable">
+        <thead><tr><th>场景</th><th>用户此刻在想什么</th><th>痛点</th><th>本应用的能力</th><th>对应知识条目</th></tr></thead>
+        <tbody>
+          <tr><td>信息搜集</td><td>"这个科技名词到底有啥用"</td><td>参数堆砌、口径不一</td><td>可溯源问答 + 引用卡片</td><td>K06–K12</td></tr>
+          <tr><td>选购纠结</td><td>"我这种需求该看哪条线"</td><td>产品线多、怕买错</td><td>三维打分推荐 + 匹配理由</td><td>K21 / K11 / K13</td></tr>
+          <tr><td>尺码与售后</td><td>"偏不偏码、能不能退"</td><td>传言混乱、规则看不懂</td><td>引用官方通用提示，不臆断</td><td>K17 / K18</td></tr>
+          <tr><td>价格与库存</td><td>"现在多少钱、有货吗"</td><td>最易被虚假优惠误导</td><td>明确拒答 + 官方渠道引导</td><td>K20</td></tr>
+          <tr><td>商家侧内容生产</td><td>"文案怎么写才不违规"</td><td>夸大表述、合规风险</td><td>文案工坊 + 违禁词校验</td><td>K22 / K20</td></tr>
+          <tr><td>商家侧口碑运营</td><td>"评论这么多，先改哪个"</td><td>反馈分散、难归因</td><td>情感分析 + 维度归因</td><td>SENTIMENT 词典</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+
+    <!-- 价值主张 -->
+    <div class="biz-sec" data-step="03">
+      <div class="section-head compact"><div><span class="eyebrow">POSITIONING</span><h2>价值主张与品牌定位</h2></div></div>
+      <div class="positioning">
+        <div class="position-quote"><svg><use href="#i-quote"/></svg><p>把「为运动员提供尽可能好的装备」的品牌信条，翻译成<strong>「为每一次提问提供尽可能可靠的依据」</strong>。</p><span>一句话定位：一条可溯源、不逼单、懂克制的品牌智能导购与营销共创工作台。</span></div>
+        <div class="position-three">
+          <div><b>对消费者</b><p>少一点话术，多一点依据；把选择权还给人。</p></div>
+          <div><b>对品牌</b><p>延续 Only the Best for the Athlete 的倾听传统，把反馈变成可复用知识。</p></div>
+          <div><b>对商家</b><p>文案与口碑洞察提效，守住合规底线与品牌调性。</p></div>
+        </div>
+      </div>
+      <div class="principle-grid" id="principleGrid"></div>
+    </div>
+
+    <!-- 工作流 & 提示词 -->
+    <div class="biz-sec" data-step="04">
+      <div class="section-head compact"><div><span class="eyebrow">AI WORKFLOW & PROMPTS</span><h2>提示词与工作流设计</h2></div><p class="section-sub">本地检索式实现，不依赖外部大模型，运行稳定、口径可控、每条可审。</p></div>
+      <div class="flow" id="flowBox">
+        <div class="flow-node"><span>01</span><b>输入规范化</b><small>去噪 / 同义词扩展</small></div>
+        <div class="flow-arrow"><svg><use href="#i-arrow"/></svg></div>
+        <div class="flow-node"><span>02</span><b>安全护栏</b><small>超范围意图拦截</small></div>
+        <div class="flow-arrow"><svg><use href="#i-arrow"/></svg></div>
+        <div class="flow-node"><span>03</span><b>意图 + 检索</b><small>关键词 / 2-gram 加权打分</small></div>
+        <div class="flow-arrow"><svg><use href="#i-arrow"/></svg></div>
+        <div class="flow-node"><span>04</span><b>答案组织</b><small>结论 → 要点 → 引用</small></div>
+        <div class="flow-arrow"><svg><use href="#i-arrow"/></svg></div>
+        <div class="flow-node"><span>05</span><b>诚信收口</b><small>免责声明 / 转人工</small></div>
+      </div>
+      <div class="prompt-grid">
+        <div class="prompt-card">
+          <div class="prompt-head"><svg><use href="#i-chat"/></svg><b>系统提示词（问答 Agent）</b></div>
+<pre><code>你是「条纹顾问」，adidas 品牌知识服务的检索式助理。
+【硬性约束】
+1. 仅使用 &lt;KB&gt; 中提供的条目内容回答，禁止推断、
+   补全或生成任何价格、折扣、库存、疗效、鉴定结论。
+2. 每个结论后以 [Kxx] 标注依据条目，并在末尾列出
+   「来源：条目 title + source」。
+3. 检索最高分低于阈值 → 输出「知识库暂无可靠依据」，
+   给出 3 个推荐问题与「转人工」入口，不得编造。
+4. 命中 S01/S02/S03 安全规则 → 按模板拒答并说明原因。
+【输出结构】结论句 / 要点 / 引用清单 / 诚信声明
+【语气】克制、平等、不催促购买。</code></pre>
+        </div>
+        <div class="prompt-card">
+          <div class="prompt-head"><svg><use href="#i-pen"/></svg><b>文案生成提示词 & 工作流</b></div>
+<pre><code>输入：product ∈ KB 系列条目, scene, tone, audience, length
+工作流：
+  事实槽抽取 ← refs[KB] 的科技 / 系列 / 历史事实
+  → 语气模板合成（标题 + 主体 + CTA）
+  → 违禁词扫描（夸大 / 绝对化 / 限时施压）
+  → 命中即替换为克制表述并标注 "合规已处理"
+  → 附「使用依据 Kxx」与「非官方文案」标记
+【禁止】虚构功效数据、虚构优惠、冒充官方口吻
+【输出】3 个语气版本，便于 A/B 对比</code></pre>
+        </div>
+      </div>
+      <div class="workflow-note"><svg><use href="#i-info"/></svg><p><b>为何用检索式而非生成式：</b>营销场景里"乱编一句折扣"的成本远高于"少答一句"。知识库 + 规则打分保证每条结论可回溯到公开来源，拒答阈值与安全规则可审计；后续接入大模型时，只需把「答案组织」节点替换为受约束的 RAG 生成，其余护栏不变。</p></div>
+    </div>
+
+    <!-- 商业模式 -->
+    <div class="biz-sec" data-step="05">
+      <div class="section-head compact"><div><span class="eyebrow">BUSINESS MODEL</span><h2>商业模式与首年测算</h2></div><p class="section-sub">以下均为<strong>作品商业假设</strong>，用于验证变现路径自洽，非 adidas 官方数据或合作事实。</p></div>
+      <div class="biz-kpi">
+        <div><span>首年收入（测算）</span><b>¥108.4 万</b><small>四条收入线合计</small></div>
+        <div><span>首年成本（测算）</span><b>¥84.0 万</b><small>研发 / 内容 / 云 / 设计 / 合规</small></div>
+        <div><span>测算毛利率</span><b>≈ 22.5%</b><small>规模扩大后边际成本递减</small></div>
+        <div><span>付费转化假设</span><b>3%</b><small>MAU 50,000 → 1,500 人</small></div>
+      </div>
+      <div class="table-scroll"><table class="dtable" id="revenueTable">
+        <thead><tr><th>收入来源</th><th>对象</th><th>定价 / 形式</th><th>测算假设</th><th>首年</th></tr></thead><tbody></tbody>
+      </table></div>
+      <div class="two-col">
+        <div class="mini-card"><h3><svg><use href="#i-layers"/></svg> 成本结构（首年）</h3><div id="costList"></div></div>
+        <div class="mini-card"><h3><svg><use href="#i-target"/></svg> 推广渠道与获客</h3><div id="channelList"></div></div>
+      </div>
+      <div class="monetize-path">
+        <h3>变现路径：从工具到渠道</h3>
+        <ol>
+          <li><b>0–3 月 · 冷启动</b><span>免费问答 + 选品引流，跑团 / 校园社团与内容种草获客，积累可信口碑与知识库反馈。</span></li>
+          <li><b>3–6 月 · 工具化</b><span>上线文案工坊与评论洞察，Pro 会员与门店工作台开始收费，形成第一笔订阅收入。</span></li>
+          <li><b>6–12 月 · 渠道化</b><span>合规跳转官方渠道的 CPS 分成 + 品牌联合内容位，收入结构从订阅转向「订阅 + 分成」双引擎。</span></li>
+        </ol>
+        <p class="path-note"><svg><use href="#i-shield"/></svg> 所有佣金、广告与会员定价均以「不冒充官方、不虚构优惠、不隐藏推广关系」为前提；商业合作需在页面显著标注。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand"><svg><use href="#i-stripes"/></svg><div><b>STRIPE STUDIO · 三条纹智选</b><span>营销类智能网页应用概念作品 / 品牌智能营销服务站</span></div></div>
+    <p class="footer-note">本作品为教学演示用途，非 adidas 官方产品，与 adidas AG 无关联。品牌名称、标志与产品信息仅作识别与知识整理之用，相关权利归权利人所有；商品信息、价格、库存与售后请以 adidas 官方渠道为准。</p>
+    <div class="footer-links"><button data-nav="qa">智能问答</button><button data-nav="biz">创作说明</button><button id="footerHuman">转人工</button></div>
+  </div>
+</footer>
+
+<!-- 转人工弹窗 -->
+<div class="modal-mask" id="humanModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="humanTitle">
+    <button class="modal-close" id="humanClose" aria-label="关闭"><svg><use href="#i-close"/></svg></button>
+    <span class="eyebrow">HUMAN HANDOFF</span>
+    <h3 id="humanTitle">转人工 · 让真人接手</h3>
+    <p class="modal-lead">超出知识库范围、涉及订单/售后或需要判断的问题，交给品牌官方客服或门店同事更稳妥。</p>
+    <div class="modal-form">
+      <label class="field"><span>称呼</span><input id="hName" placeholder="怎么称呼你"></label>
+      <label class="field"><span>联系方式（选填）</span><input id="hContact" placeholder="手机 / 邮箱，仅用于本次演示回执"></label>
+      <label class="field"><span>问题摘要</span><textarea id="hIssue" rows="3" placeholder="简单描述你想解决的问题"></textarea></label>
+      <label class="field"><span>紧急程度</span><select id="hLevel"><option>普通 · 24 小时内回复</option><option>较急 · 4 小时内回复</option><option>订单/售后 · 建议直接联系官方客服</option></select></label>
+    </div>
+    <button class="btn btn-black btn-block" id="humanSubmit"><svg><use href="#i-headset"/></svg> 生成转人工工单</button>
+    <p class="modal-fine"><svg><use href="#i-info"/></svg> 演示环境不会真实提交或保存你的信息，工单号仅在本次页面会话内生成。</p>
+    <div id="humanDone" class="human-done" hidden></div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
